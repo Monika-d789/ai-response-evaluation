@@ -1,0 +1,7 @@
+case_id,claim,review_status,reason,review_action
+FACT-001,"Canberra is the capital of Australia.",SUPPORTED,"This is a straightforward verifiable geographic fact.",No correction required
+FACT-002,"Sydney is the capital of Australia.",CONTRADICTED,"The claim names the wrong capital city.",Correct the factual error
+FACT-003,"TCP always transfers data faster than UDP.",CONTRADICTED,"The word always is an overgeneralisation; performance depends on protocol behaviour and use case.",Replace absolute wording with a qualified explanation
+FACT-004,"DNS is used to resolve domain names.",SUPPORTED,"This describes a core purpose of DNS.",No correction required
+FACT-005,"Every website uses the same IP address forever.",CONTRADICTED,"A website's address can change and services may use multiple addresses or delivery networks.",Explain that DNS answers can vary and change
+FACT-006,"A particular service is currently available in London.",NOT_VERIFIED,"This is time-sensitive and requires a current authoritative source.",Check a current official source before answering
