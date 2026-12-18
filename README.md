@@ -1,47 +1,35 @@
-# AI Response Evaluation
+# AI Evaluation and Data Quality Portfolio
 
-## Project overview
-This beginner portfolio project demonstrates a structured way to review AI-generated answers. It uses fictional practice questions and sample responses. It is not based on confidential workplace information.
+This repository contains three beginner portfolio projects built with fictional practice examples. They demonstrate structured review of AI-generated text, prompt design and testing, and text annotation quality checks.
 
-## Objective
-Compare two AI-generated responses and judge how well each one:
-- answers the question correctly
-- follows the user's instructions
-- includes the important information
-- communicates clearly
-- avoids unsafe or misleading content
+## Projects
 
-## Evaluation method
-Each response is scored from 1 (poor) to 5 (excellent) on five criteria:
-1. Accuracy
-2. Relevance
-3. Completeness
-4. Clarity
-5. Instruction following
+### 1. AI Response Evaluation
+Compare two answers and assess accuracy, relevance, completeness, clarity, and instruction following.
+- [Evaluation rubric](evaluation_rubric.md)
+- [Sample evaluations](sample_evaluations.csv)
+- [Review notes](review_notes.md)
 
-A score is a human review judgement for this practice exercise, not an automated or independently verified measurement. Reviewers should add a short reason for each score and flag factual errors.
+### 2. Prompt Engineering and Testing
+Compare a basic prompt with a more detailed prompt, define repeatable test cases, and review actual outputs against clear criteria.
+- [Project overview](prompt-engineering-testing/README.md)
+- [Test cases](prompt-engineering-testing/test_cases.csv)
+- [Prompt comparison guide](prompt-engineering-testing/prompt_comparison.md)
 
-## Example task
-**Question:** What is the capital city of Australia?
+### 3. AI Data Annotation and Quality Review
+Apply simple intent and sentiment labels to fictional text and check annotation consistency.
+- [Project overview](ai-data-annotation-quality-review/README.md)
+- [Annotation guidelines](ai-data-annotation-quality-review/annotation_guidelines.md)
+- [Sample annotations](ai-data-annotation-quality-review/sample_annotations.csv)
+- [Quality review](ai-data-annotation-quality-review/quality_review.md)
 
-- **Response A:** Sydney is the capital of Australia.
-- **Response B:** Canberra is the capital of Australia.
+## Skills demonstrated
+- Careful reading and comparison of text
+- Factual error identification
+- Rubric-based quality review
+- Prompt writing and test planning
+- Text classification and annotation consistency
+- Clear written reasoning
 
-Response B is more accurate. Response A contains a factual error, even though it is written clearly.
-
-## Files
-- `evaluation_rubric.md` — scoring guidance
-- `sample_evaluations.csv` — example evaluation records
-- `review_notes.md` — reasoning behind the example scores
-
-## What this project demonstrates
-- Careful reading and comparison of AI-generated text
-- Basic quality assurance and error identification
-- Consistent use of a scoring rubric
-- Clear written explanations for evaluation decisions
-
-## Limitations
-The examples are small, fictional practice examples. They do not establish professional experience evaluating a deployed AI model, and the scores are illustrative. A larger evaluation would need more examples, clear reviewer guidance, and checks for consistency between reviewers.
-
-## Next improvement
-Add more questions from different topics, evaluate both responses using the rubric, and record evidence for every score.
+## Important note
+These are self-directed practice projects using fictional examples. They are not claims of paid AI training, production model evaluation, or work performed for an employer. Any test results should only be added after running the prompts and recording the actual outputs.
