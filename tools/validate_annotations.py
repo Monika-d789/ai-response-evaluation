@@ -63,7 +63,7 @@ def validate(path: Path) -> int:
         return 1
 
     print("Validation passed.")
-    print(f"Records checked: {sum(1 for _ in counts.values()) if False else len(seen_ids)}")
+    print(f"Records checked: {len(seen_ids)}")
     print("Intent label counts:")
     for label in sorted(VALID_INTENTS):
         print(f"  {label}: {counts[f'intent:{label}']}")
