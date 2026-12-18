@@ -1,35 +1,50 @@
 # AI Evaluation and Data Quality Portfolio
 
-This repository contains three beginner portfolio projects built with fictional practice examples. They demonstrate structured review of AI-generated text, prompt design and testing, and text annotation quality checks.
+A collection of self-directed practice projects demonstrating skills relevant to AI Trainer, LLM Evaluator, AI Data Annotator and AI Quality Analyst roles.
 
-## Projects
+## Featured projects
 
 ### 1. AI Response Evaluation
-Compare two answers and assess accuracy, relevance, completeness, clarity, and instruction following.
-- [Evaluation rubric](evaluation_rubric.md)
-- [Sample evaluations](sample_evaluations.csv)
-- [Review notes](review_notes.md)
+Compare answers using a consistent rubric for accuracy, relevance, completeness, clarity and instruction following.
+- [Rubric](evaluation_rubric.md)
+- [Sample evaluation records](sample_evaluations.csv)
+- [Reviewer notes](review_notes.md)
 
 ### 2. Prompt Engineering and Testing
-Compare a basic prompt with a more detailed prompt, define repeatable test cases, and review actual outputs against clear criteria.
-- [Project overview](prompt-engineering-testing/README.md)
+Design prompts with explicit constraints and define repeatable tests.
+- [Project guide](prompt-engineering-testing/README.md)
 - [Test cases](prompt-engineering-testing/test_cases.csv)
-- [Prompt comparison guide](prompt-engineering-testing/prompt_comparison.md)
+- [Comparison template](prompt-engineering-testing/prompt_comparison.md)
 
 ### 3. AI Data Annotation and Quality Review
-Apply simple intent and sentiment labels to fictional text and check annotation consistency.
-- [Project overview](ai-data-annotation-quality-review/README.md)
+Apply intent and sentiment labels to fictional text and check consistency.
+- [Project guide](ai-data-annotation-quality-review/README.md)
 - [Annotation guidelines](ai-data-annotation-quality-review/annotation_guidelines.md)
 - [Sample annotations](ai-data-annotation-quality-review/sample_annotations.csv)
 - [Quality review](ai-data-annotation-quality-review/quality_review.md)
 
-## Skills demonstrated
-- Careful reading and comparison of text
-- Factual error identification
-- Rubric-based quality review
-- Prompt writing and test planning
-- Text classification and annotation consistency
-- Clear written reasoning
+### 4. Technical AI Answer Evaluation: Networking
+Review technical explanations of IP addressing, DNS, routers, switches, TCP/UDP and safe troubleshooting.
+- [Project guide](technical-answer-evaluation/README.md)
+- [Networking test cases](technical-answer-evaluation/networking_test_cases.csv)
+- [Review template](technical-answer-evaluation/review_template.md)
 
-## Important note
-These are self-directed practice projects using fictional examples. They are not claims of paid AI training, production model evaluation, or work performed for an employer. Any test results should only be added after running the prompts and recording the actual outputs.
+### 5. Factuality and Error Analysis
+Break AI answers into claims and classify evidence as supported, contradicted or not verified.
+- [Project guide](evaluation-practice-and-error-analysis/README.md)
+- [Claim review examples](evaluation-practice-and-error-analysis/claim_review_examples.csv)
+- [Claim checklist](evaluation-practice-and-error-analysis/claim_checklist.md)
+
+## Skills demonstrated
+- Rubric-based response evaluation
+- Factuality and error identification
+- Prompt design and test planning
+- Text classification and annotation quality checks
+- Technical reading and beginner-level networking concepts
+- Clear, evidence-based reviewer notes
+
+## How to read this portfolio
+Each project includes practice material, guidelines and review templates. Where actual AI outputs or measured results have not yet been collected, the files say so explicitly. Add your own dated test runs, evidence and findings as you complete the exercises.
+
+## Transparency
+These are self-directed practice projects using fictional examples and public foundational knowledge. They are not paid client work, production model evaluations, or employer-sponsored projects. No confidential customer or workplace data is included.
