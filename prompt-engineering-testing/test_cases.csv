@@ -1,0 +1,4 @@
+test_id,task,required_constraints,what_to_check
+P-001,Explain what an IP address is to a beginner,Plain English; maximum 120 words; one analogy; one example; no unexplained jargon,Accuracy and compliance with all constraints
+P-002,Explain the difference between a router and a switch to a beginner,Plain English; compare their main purposes; include one simple example,Correct distinction and beginner-friendly clarity
+P-003,Give three safe steps to take when a home Wi-Fi connection stops working,Exactly three steps; safe non-technical actions; no invented diagnosis,Relevance; safety; exactly three actionable steps
