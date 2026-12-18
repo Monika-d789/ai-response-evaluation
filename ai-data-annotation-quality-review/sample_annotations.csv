@@ -1,0 +1,9 @@
+record_id,text,intent_label,sentiment_label,review_note
+T001,"Where is my parcel? It was meant to arrive yesterday.",ORDER_STATUS,NEGATIVE,"Asks about delivery and expresses dissatisfaction about delay."
+T002,"Could you tell me how to request a refund?",REFUND_REQUEST,NEUTRAL,"Asks for refund information without expressing emotion."
+T003,"Thank you, the delivery arrived earlier than expected.",ORDER_STATUS,POSITIVE,"Mentions delivery and clearly expresses satisfaction."
+T004,"What time does customer support open?",GENERAL_ENQUIRY,NEUTRAL,"General information question."
+T005,"I want my money back because the item is damaged.",REFUND_REQUEST,NEGATIVE,"Explicit refund request and dissatisfaction."
+T006,"Has my order been dispatched?",ORDER_STATUS,NEUTRAL,"Asks for order progress without clear emotion."
+T007,"The service was excellent, thank you.",GENERAL_ENQUIRY,POSITIVE,"Positive statement, but no specific request matching other intent labels."
+T008,"Can someone explain the payment options?",GENERAL_ENQUIRY,NEUTRAL,"General information request."
