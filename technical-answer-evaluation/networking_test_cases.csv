@@ -1,0 +1,11 @@
+test_id,topic,question,expected_facts_to_verify,common_error_to_watch_for
+NET-001,IP addressing,What is an IP address?,Identifies a network-layer address used to identify an interface or endpoint for communication; distinguishes IPv4 and IPv6 if relevant,Confusing an IP address with a MAC address
+NET-002,DNS,What does DNS do?,Explains that DNS translates domain names to information such as IP addresses,Claiming DNS encrypts all web traffic
+NET-003,Router,What is the main job of a router?,Explains forwarding packets between different IP networks,Claiming a router and switch perform exactly the same role
+NET-004,Switch,What does a typical Ethernet switch do?,Connects devices within a LAN and forwards frames using MAC address information,Claiming a basic Layer 2 switch routes between separate IP networks
+NET-005,TCP,What is TCP known for?,Connection-oriented communication with reliable, ordered delivery mechanisms,Claiming TCP is always faster than UDP
+NET-006,UDP,When might UDP be used?,Explains lower-overhead datagram delivery without TCP-style delivery guarantees; gives suitable use case,Claiming UDP guarantees delivery and ordering
+NET-007,OSI model,What is the purpose of the OSI model?,Describes a conceptual seven-layer framework for understanding network communication,Presenting the model as a physical device or protocol
+NET-008,Subnetting,Why is subnetting used?,Explains dividing an IP network into smaller logical networks and efficient address organisation,Confusing subnet mask with default gateway
+NET-009,DHCP,What does DHCP commonly provide to clients?,Automatically provides network configuration such as IP address, subnet mask, gateway and DNS settings,Claiming DHCP resolves domain names
+NET-010,Safe troubleshooting,What is a safe first step if a device cannot connect to Wi-Fi?,Suggests checking Wi-Fi state, airplane mode, connection status or restarting the device; avoids risky changes,Recommending factory reset or disabling security as a first step
